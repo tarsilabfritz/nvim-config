@@ -1,0 +1,18 @@
+return {
+    {
+        "folke/todo-comments.nvim",
+        dependencies = {
+            "nvim-lua/plenary.nvim",
+        },
+        event = { "BufReadPost", "BufNewFile" },
+
+        opts = {
+            signs = true,
+            highlight = {
+                before = "",
+                keyword = "wide",
+                after = "fg",
+            },
+        },
+    },
+}
