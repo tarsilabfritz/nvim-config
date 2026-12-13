@@ -41,4 +41,5 @@ opt.softtabstop = 4		-- spaces inserted when pressing TAB
 
 -- ==== LOAD CONFIGS ====
 require("keymaps")
+require("autocmds")
 require("config.lazy")
