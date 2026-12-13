@@ -34,6 +34,11 @@ opt.confirm = true		-- ask for confirmation instead of abandoing unsaved changes
 opt.splitright = true		-- open vertical splits to the right (:vsplit)
 opt.splitbelow = true		-- open horizontal splits below (:split)
 
+opt.expandtab = true		-- use spaces instead of tabs
+opt.tabstop = 4			-- number of spaces a tab represents
+opt.shiftwidth = 4		-- identation width
+opt.softtabstop = 4		-- spaces inserted when pressing TAB
 
 -- ==== LOAD CONFIGS ====
 require("keymaps")
+require("config.lazy")
